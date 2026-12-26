@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.9.3
+
+This is a maintenance release. The public API is the same as in 1.9.2, so you can update without changing your code.
+
+### Fixed
+- The editor's upload preview no longer closes the app when the video cannot be loaded.
+
 ## 1.9.2
 
 This release adds press-and-hold 2x playback to shortform detail and streamlines the editor upload flow.
